@@ -2,7 +2,7 @@
 1  Nisrina Aslim              25.11.6342 |
 2  Niswa Novelda              25.11.6389 |
 3  Tarsisia Theodora Milly    25.11.6381 |
-4  Fadil Mai Antoni           25.11.6381 |
+4  Fadil Mai Antoni           25.11.6392 |
 
 
 # Chatbot Jastip Konser & War Tiket
