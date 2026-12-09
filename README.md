@@ -1,12 +1,8 @@
-[README.md](https://github.com/user-attachments/files/36077873/README.md)
 ## Anggota Kelompok
 
 | No |       Nama Lengkap         |     NIM    |
-
 | 1  | Nisrina Aslim              | 25.11.6342 |
-
 | 2  | Niswa Novelda              | 25.11.6389 |
-
 | 3  | tarsisia Theoddora Milly   | 25.11.6381 |
 
 # Chatbot Jastip Konser & War Tiket
